@@ -1,0 +1,7 @@
+Install skill dari repo github 
+
+- REA VIDEO
+- REMOTION/HYPERFRAME
+- GSAP 
+- FFMPEG
+- WHISPER
